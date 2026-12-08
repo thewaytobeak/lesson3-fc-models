@@ -1,0 +1,75 @@
+{
+  "comparison": {
+    "no_regularization": {
+      "params": 242762,
+      "time": 90.71551179885864,
+      "final_train_acc": 0.99105,
+      "final_test_acc": 0.9762,
+      "train_test_gap": 0.01485000000000003
+    },
+    "dropout_0.1": {
+      "params": 242762,
+      "time": 93.5344181060791,
+      "final_train_acc": 0.9861333333333333,
+      "final_test_acc": 0.98,
+      "train_test_gap": 0.006133333333333324
+    },
+    "dropout_0.3": {
+      "params": 242762,
+      "time": 90.66591215133667,
+      "final_train_acc": 0.97455,
+      "final_test_acc": 0.9761,
+      "train_test_gap": -0.0015499999999999403
+    },
+    "dropout_0.5": {
+      "params": 242762,
+      "time": 90.09099411964417,
+      "final_train_acc": 0.95495,
+      "final_test_acc": 0.9736,
+      "train_test_gap": -0.018650000000000055
+    },
+    "batchnorm_only": {
+      "params": 243658,
+      "time": 91.08555197715759,
+      "final_train_acc": 0.9935166666666667,
+      "final_test_acc": 0.9791,
+      "train_test_gap": 0.014416666666666744
+    },
+    "dropout_0.3_batchnorm": {
+      "params": 243658,
+      "time": 91.50631141662598,
+      "final_train_acc": 0.9740166666666666,
+      "final_test_acc": 0.9806,
+      "train_test_gap": -0.0065833333333333854
+    },
+    "l2_weight_decay": {
+      "params": 242762,
+      "time": 89.27331113815308,
+      "final_train_acc": 0.98995,
+      "final_test_acc": 0.9769,
+      "train_test_gap": 0.013050000000000006
+    }
+  },
+  "adaptive": {
+    "adaptive_dropout": {
+      "final_test_acc": 0.9773,
+      "gap": -0.026183333333333225
+    },
+    "batchnorm_momentum_0.1": {
+      "final_test_acc": 0.9816,
+      "gap": 0.0121
+    },
+    "batchnorm_momentum_0.9": {
+      "final_test_acc": 0.9752,
+      "gap": 0.018383333333333418
+    },
+    "adaptive_batchnorm_momentum": {
+      "final_test_acc": 0.9809,
+      "gap": 0.012633333333333385
+    },
+    "dropout_bn_l2": {
+      "final_test_acc": 0.9829,
+      "gap": -0.00993333333333335
+    }
+  }
+}

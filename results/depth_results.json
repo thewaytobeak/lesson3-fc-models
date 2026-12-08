@@ -1,0 +1,71 @@
+{
+  "no_regularization": {
+    "1_layer": {
+      "params": 7850,
+      "time": 57.13474082946777,
+      "final_train_acc": 0.9238333333333333,
+      "final_test_acc": 0.9235
+    },
+    "2_layers": {
+      "params": 101770,
+      "time": 54.56755208969116,
+      "final_train_acc": 0.9832333333333333,
+      "final_test_acc": 0.9724
+    },
+    "3_layers": {
+      "params": 118282,
+      "time": 56.93809270858765,
+      "final_train_acc": 0.9838833333333333,
+      "final_test_acc": 0.9759
+    },
+    "5_layers": {
+      "params": 151306,
+      "time": 57.8311562538147,
+      "final_train_acc": 0.9820833333333333,
+      "final_test_acc": 0.9766
+    },
+    "7_layers": {
+      "params": 184330,
+      "time": 58.03726649284363,
+      "final_train_acc": 0.9789666666666667,
+      "final_test_acc": 0.9722
+    }
+  },
+  "dropout_batchnorm": {
+    "1_layer": {
+      "params": 7850,
+      "time": 53.203040599823,
+      "final_train_acc": 0.92375,
+      "final_test_acc": 0.9243,
+      "train_test_gap": -0.0005500000000000504
+    },
+    "2_layers": {
+      "params": 102026,
+      "time": 54.87795162200928,
+      "final_train_acc": 0.9638666666666666,
+      "final_test_acc": 0.9718,
+      "train_test_gap": -0.007933333333333348
+    },
+    "3_layers": {
+      "params": 118794,
+      "time": 55.78655195236206,
+      "final_train_acc": 0.9624833333333334,
+      "final_test_acc": 0.9778,
+      "train_test_gap": -0.015316666666666645
+    },
+    "5_layers": {
+      "params": 152330,
+      "time": 58.14543867111206,
+      "final_train_acc": 0.9544166666666667,
+      "final_test_acc": 0.9758,
+      "train_test_gap": -0.02138333333333331
+    },
+    "7_layers": {
+      "params": 185866,
+      "time": 60.064035177230835,
+      "final_train_acc": 0.9459666666666666,
+      "final_test_acc": 0.972,
+      "train_test_gap": -0.026033333333333353
+    }
+  }
+}

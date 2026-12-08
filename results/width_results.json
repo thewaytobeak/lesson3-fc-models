@@ -1,0 +1,131 @@
+{
+  "width_comparison": {
+    "narrow_64_32_16": {
+      "sizes": [
+        64,
+        32,
+        16
+      ],
+      "params": 53018,
+      "time": 55.13899278640747,
+      "final_train_acc": 0.9685166666666667,
+      "final_test_acc": 0.9663
+    },
+    "medium_256_128_64": {
+      "sizes": [
+        256,
+        128,
+        64
+      ],
+      "params": 242762,
+      "time": 55.601991176605225,
+      "final_train_acc": 0.9850666666666666,
+      "final_test_acc": 0.9755
+    },
+    "wide_1024_512_256": {
+      "sizes": [
+        1024,
+        512,
+        256
+      ],
+      "params": 1462538,
+      "time": 73.06966042518616,
+      "final_train_acc": 0.9878333333333333,
+      "final_test_acc": 0.976
+    },
+    "very_wide_2048_1024_512": {
+      "sizes": [
+        2048,
+        1024,
+        512
+      ],
+      "params": 4235786,
+      "time": 70.92088556289673,
+      "final_train_acc": 0.9879,
+      "final_test_acc": 0.9775
+    }
+  },
+  "grid_search": {
+    "64_narrowing": {
+      "sizes": [
+        64,
+        32,
+        16
+      ],
+      "best_test_acc": 0.9618,
+      "params": 53018
+    },
+    "64_constant": {
+      "sizes": [
+        64,
+        64,
+        64
+      ],
+      "best_test_acc": 0.9564,
+      "params": 59210
+    },
+    "64_widening": {
+      "sizes": [
+        16,
+        32,
+        64
+      ],
+      "best_test_acc": 0.943,
+      "params": 15866
+    },
+    "256_narrowing": {
+      "sizes": [
+        256,
+        128,
+        64
+      ],
+      "best_test_acc": 0.9757,
+      "params": 242762
+    },
+    "256_constant": {
+      "sizes": [
+        256,
+        256,
+        256
+      ],
+      "best_test_acc": 0.9761,
+      "params": 335114
+    },
+    "256_widening": {
+      "sizes": [
+        64,
+        128,
+        256
+      ],
+      "best_test_acc": 0.9716,
+      "params": 94154
+    },
+    "1024_narrowing": {
+      "sizes": [
+        1024,
+        512,
+        256
+      ],
+      "best_test_acc": 0.9756,
+      "params": 1462538
+    },
+    "1024_constant": {
+      "sizes": [
+        1024,
+        1024,
+        1024
+      ],
+      "best_test_acc": 0.9802,
+      "params": 2913290
+    },
+    "1024_widening": {
+      "sizes": [
+        256,
+        512,
+        1024
+      ],
+      "best_test_acc": 0.9759,
+      "params": 868106
+    }
+  }
+}
